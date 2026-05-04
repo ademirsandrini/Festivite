@@ -1,0 +1,523 @@
+form {
+  margin-inline: 8.125rem;
+}
+
+form fieldset {
+  border: none;
+  display: grid;
+  gap: 1rem;
+}
+
+form fieldset legend {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--text-head);
+  font: var(--head-sm);
+  margin-bottom: 1.5rem;
+}
+
+form fieldset legend label {
+  display: block;
+}
+
+input:not([type="radio"], [type="checkbox"]),
+textarea {
+  cursor: pointer;
+  appearance: none;
+  border: 1px solid var(--input-stroke);
+  background-color: var(--input-base);
+  border-radius: 0.5rem;
+  height: 3rem;
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  color: var(--text-head);
+  font: 400 var(--body-md);
+}
+
+input:not([type="radio"]):focus-within,
+textarea:focus-within {
+  outline: 1px solid var(--brand-light);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--input-placeholder);
+  font: 400 var(--body-md);
+}
+
+.input-wrapper input:not(:focus):invalid {
+  outline: 1px solid var(--danger);
+}
+
+.input-wrapper input:not(:focus):invalid ~ .error {
+  display: flex;
+}
+
+.error {
+  display: none;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.error span {
+  color: var(--danger);
+  font: var(--body-xs);
+}
+
+.error img {
+  height: 1rem;
+  width: 1rem;
+}
+
+fieldset + fieldset {
+  margin-top: 3rem;
+}
+
+#event label {
+  color: var(--text-body);
+  font: 400 var(--body-sm);
+}
+
+#event .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+#event .grid input[type="datetime-local"] {
+  text-transform: uppercase;
+  color: var(--input-placeholder);
+  font: 400 var(--body-md);
+}
+
+#event .grid input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  opacity: 0;
+}
+
+#event .radio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 1px solid var(--input-stroke);
+  height: 3rem;
+  border-radius: 0.5rem;
+  background-color: var(--input-base);
+  margin-top: 0.75rem;
+}
+
+#event .radio .radio-select {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  gap: 0.5rem;
+}
+
+#event .radio .radio-select svg {
+  object-fit: cover;
+  aspect-ratio: 1/1;
+}
+
+#event .radio .radio-select input,
+#event .radio .radio-select input:hover,
+#event .radio .radio-select input:focus {
+  position: absolute;
+  appearance: none;
+  height: 3rem;
+  width: 100%;
+  cursor: pointer;
+}
+
+#event .radio .radio-select:has(:checked) {
+  border-radius: 0.25rem;
+  margin: 0.25rem;
+  color: var(--text-head);
+  background-color: var(--shape-button);
+}
+
+#event .radio .radio-select:has(:checked) label {
+  color: var(--text-head);
+}
+
+#event .radio .radio-select:has(:checked) svg path {
+  stroke: var(--brand-light);
+}
+
+#event textarea {
+  overflow: hidden;
+  height: 8.5rem;
+}
+
+#style label {
+  font: 400 var(--body-sm);
+  color: var(--text-head);
+}
+
+#style .flex {
+  display: flex;
+  justify-content: space-around;
+  gap: 0.75rem;
+  margin-block: 1rem 1.75rem;
+}
+
+#style .content-radio {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: var(--shape-button);
+}
+
+#style .content-radio .color-radio {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+#style .content-radio .color-radio input,
+#style .content-radio .color-radio input:hover,
+#style .content-radio .color-radio input:focus {
+  position: absolute;
+  appearance: none;
+  cursor: pointer;
+  width: 100%;
+  height: 100%;
+}
+
+#style .content-radio:has(:checked) {
+  outline: 3px solid var(--brand-light);
+}
+
+#style .content-radio:hover,
+#style .content-radio:focus-within {
+  background-color: var(--shape-hover);
+}
+
+#style .grid {
+  margin-top: 1rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+#light-plan {
+  display: flex;
+  gap: 6.5rem;
+}
+
+#light-plan .bright {
+  min-width: 11rem;
+  padding-right: 3.5rem;
+}
+
+#light-plan .bright label {
+  display: block;
+  color: var(--text-body);
+  margin-bottom: 0.75rem;
+}
+
+#light-plan .bright .flex-2 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#light-plan .bright .flex-2:has(.ipt input:checked) .escuro {
+  display: none;
+}
+
+#light-plan .bright .flex-2:has(.ipt input:checked) .claro {
+  display: unset;
+}
+
+#light-plan .bright .flex-2 span {
+  font: 400 var(--body-sm);
+  color: var(--text-head);
+}
+
+#light-plan .bright .flex-2 .claro {
+  display: none;
+}
+
+#light-plan .bright .ipt {
+  display: grid;
+  align-items: center;
+  position: relative;
+  background-color: var(--input-base);
+  width: 4rem;
+  height: 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--input-stroke);
+}
+
+#light-plan .bright .ipt input {
+  all: unset;
+  position: absolute;
+  height: 1.5rem;
+  width: 1.5rem;
+  background-color: var(--input-stroke);
+  border-radius: 50%;
+  margin: 0.25rem;
+  cursor: pointer;
+}
+
+#light-plan .bright .ipt:has(input:checked) {
+  background-color: var(--brand-light);
+}
+
+#light-plan .bright .ipt:has(input:checked) input {
+  background-color: var(--text-head);
+  justify-self: end;
+}
+
+/* Tema Claro */
+#proj:has(#light-plan .bright .ipt input:checked) {
+  background-color: #ffffff;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) main {
+  background-color: #ffffff;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) main h1 {
+  color: #1e1e1e;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked)
+  input:not([type="radio"], [type="checkbox"]),
+#proj:has(#light-plan .bright .ipt input:checked) textarea {
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+  color: #1e1e1e;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) input::placeholder,
+#proj:has(#light-plan .bright .ipt input:checked) textarea::placeholder {
+  color: #999999;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #event label {
+  color: #666666;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #event .radio {
+  background-color: #f5f5f5;
+  border: 1px solid #e0e0e0;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked)
+  #event
+  .radio
+  .radio-select:has(:checked) {
+  background-color: #e8e8e8;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #style label {
+  color: #1e1e1e;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #style .content-radio {
+  background-color: #f0f0f0;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #light-plan .bright label {
+  color: #666666;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) #light-plan .bright .ipt {
+  background-color: #e0e0e0;
+  border: 1px solid #cccccc;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) form fieldset legend {
+  color: #1e1e1e;
+}
+
+#proj:has(#light-plan .bright .ipt input:checked) .error {
+  color: #ff5959;
+}
+
+#wallpap {
+  display: flex;
+}
+
+#fotocap {
+  color: var(--text-body);
+  font: 400 var(--body-sm);
+}
+
+.docfile {
+  margin-top: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  position: relative;
+}
+
+.docfile .docinpt {
+  cursor: pointer;
+  z-index: 1;
+  background-color: var(--shape-button);
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  padding: 0.75rem;
+  gap: 0.5rem;
+  border-radius: 0.5rem;
+  font: 400 var(--body-sm);
+  color: var(--text-head);
+}
+
+.docfile .docinpt:hover {
+  background-color: var(--shape-hover);
+}
+
+.docfile .docinpt:hover svg path {
+  stroke: var(--brand-light);
+}
+
+.docfile input {
+  all: unset;
+  font: 400 var(--body-md);
+  color: var(--input-placeholder);
+}
+
+.docfile input::file-selector-button {
+  display: none;
+}
+#data {
+  padding-bottom: 3rem;
+  border-bottom: 1px solid var(--input-stroke);
+}
+
+#data legend img {
+  height: 1.5rem;
+  width: 1.5rem;
+}
+
+#data label {
+  font: 400 var(--body-sm);
+  color: var(--text-body);
+}
+
+#data .requid .danger {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+#data .requid .danger span {
+  color: var(--danger);
+  font: var(--body-xs);
+}
+
+#data .requid .danger img {
+  height: 1rem;
+  width: 1rem;
+}
+
+#data .requid input:invalid {
+  border: 1px solid var(--danger);
+}
+
+#data .requid input:focus-within {
+  border: none;
+}
+
+#data .requid input:valid + .danger,
+#data .requid input:focus-within + .danger {
+  display: none;
+}
+
+#data .colum {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+#checks {
+  padding-top: 2.5rem;
+  display: grid;
+  gap: 0.5rem;
+}
+
+#checks label {
+  font: 400 var(--body-sm);
+  color: var(--text-body);
+}
+
+#checks a {
+  color: var(--brand-light);
+}
+
+#checks a:hover {
+  color: var(--brand-mid);
+}
+
+#checks .align {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#checks .box {
+  background-color: var(--input-base);
+  position: relative;
+  height: 1.25rem;
+  width: 1.25rem;
+  border: 1px solid var(--input-stroke);
+  border-radius: 0.25rem;
+}
+
+#checks .box input {
+  all: unset;
+  appearance: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+#checks .box:has(:checked) {
+  background-image: url(../assets/icons/check.svg);
+  background-size: cover;
+  border: 1px solid var(--brand-light);
+  border-radius: 0.25rem;
+}
+#upload {
+  margin-inline: auto 0;
+  margin-block: 3rem 5rem;
+  background-color: var(--brand-dark);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1.25rem;
+  height: 3rem;
+  width: 11rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+#upload img {
+  height: 1.25rem;
+  width: 1.25rem;
+}
+
+#upload button {
+  all: unset;
+  font: 500 var(--body-md);
+  color: var(--text-head);
+}
+
+#upload:hover {
+  background-color: var(--brand-mid);
+}
