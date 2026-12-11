@@ -3,18 +3,18 @@ form {
 }
 
 form fieldset {
-  border: none;
   display: grid;
   gap: 1rem;
+  border: none;
 }
 
 form fieldset legend {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 0.75rem;
+  margin-bottom: 1.5rem;
   color: var(--text-head);
   font: var(--head-sm);
-  margin-bottom: 1.5rem;
 }
 
 form fieldset legend label {
@@ -59,8 +59,8 @@ textarea::placeholder {
 }
 
 .error {
-  display: none;
   align-items: center;
+  display: none;
   gap: 0.5rem;
   margin-top: 0.5rem;
 }
@@ -86,14 +86,14 @@ fieldset + fieldset {
 
 #event .grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
   gap: 1rem;
+  grid-template-columns: 1fr 1fr;
 }
 
 #event .grid input[type="datetime-local"] {
-  text-transform: uppercase;
   color: var(--input-placeholder);
   font: 400 var(--body-md);
+  text-transform: uppercase;
 }
 
 #event .grid input[type="datetime-local"]::-webkit-calendar-picker-indicator {
@@ -111,33 +111,33 @@ fieldset + fieldset {
 }
 
 #event .radio .radio-select {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   position: relative;
+  align-items: center;
+  display: flex;
   gap: 0.5rem;
+  justify-content: center;
 }
 
 #event .radio .radio-select svg {
-  object-fit: cover;
   aspect-ratio: 1/1;
+  object-fit: cover;
 }
 
 #event .radio .radio-select input,
 #event .radio .radio-select input:hover,
 #event .radio .radio-select input:focus {
   position: absolute;
-  appearance: none;
   height: 3rem;
   width: 100%;
   cursor: pointer;
+  appearance: none;
 }
 
 #event .radio .radio-select:has(:checked) {
-  border-radius: 0.25rem;
   margin: 0.25rem;
   color: var(--text-head);
   background-color: var(--shape-button);
+  border-radius: 0.25rem;
 }
 
 #event .radio .radio-select:has(:checked) label {
@@ -149,36 +149,36 @@ fieldset + fieldset {
 }
 
 #event textarea {
-  overflow: hidden;
   height: 8.5rem;
+  overflow: hidden;
 }
 
 #style label {
-  font: 400 var(--body-sm);
   color: var(--text-head);
+  font: 400 var(--body-sm);
 }
 
 #style .flex {
   display: flex;
-  justify-content: space-around;
   gap: 0.75rem;
+  justify-content: space-around;
   margin-block: 1rem 1.75rem;
 }
 
 #style .content-radio {
-  display: flex;
-  align-items: center;
-  justify-content: center;
   position: relative;
-  width: 3rem;
+  align-items: center;
+  display: flex;
   height: 3rem;
-  border-radius: 50%;
+  justify-content: center;
+  width: 3rem;
   background-color: var(--shape-button);
+  border-radius: 50%;
 }
 
 #style .content-radio .color-radio {
-  width: 2rem;
   height: 2rem;
+  width: 2rem;
   border-radius: 50%;
 }
 
@@ -186,10 +186,10 @@ fieldset + fieldset {
 #style .content-radio .color-radio input:hover,
 #style .content-radio .color-radio input:focus {
   position: absolute;
-  appearance: none;
-  cursor: pointer;
-  width: 100%;
   height: 100%;
+  width: 100%;
+  cursor: pointer;
+  appearance: none;
 }
 
 #style .content-radio:has(:checked) {
@@ -202,10 +202,10 @@ fieldset + fieldset {
 }
 
 #style .grid {
-  margin-top: 1rem;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
   gap: 8px;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 1rem;
 }
 
 #light-plan {
@@ -220,13 +220,13 @@ fieldset + fieldset {
 
 #light-plan .bright label {
   display: block;
-  color: var(--text-body);
   margin-bottom: 0.75rem;
+  color: var(--text-body);
 }
 
 #light-plan .bright .flex-2 {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 0.75rem;
 }
 
@@ -239,8 +239,8 @@ fieldset + fieldset {
 }
 
 #light-plan .bright .flex-2 span {
-  font: 400 var(--body-sm);
   color: var(--text-head);
+  font: 400 var(--body-sm);
 }
 
 #light-plan .bright .flex-2 .claro {
@@ -262,10 +262,10 @@ fieldset + fieldset {
   all: unset;
   position: absolute;
   height: 1.5rem;
+  margin: 0.25rem;
   width: 1.5rem;
   background-color: var(--input-stroke);
   border-radius: 50%;
-  margin: 0.25rem;
   cursor: pointer;
 }
 
@@ -274,8 +274,8 @@ fieldset + fieldset {
 }
 
 #light-plan .bright .ipt:has(input:checked) input {
-  background-color: var(--text-head);
   justify-self: end;
+  background-color: var(--text-head);
 }
 
 /* Tema Claro */
@@ -294,9 +294,9 @@ fieldset + fieldset {
 #proj:has(#light-plan .bright .ipt input:checked)
   input:not([type="radio"], [type="checkbox"]),
 #proj:has(#light-plan .bright .ipt input:checked) textarea {
+  color: #1e1e1e;
   background-color: #f5f5f5;
   border: 1px solid #e0e0e0;
-  color: #1e1e1e;
 }
 
 #proj:has(#light-plan .bright .ipt input:checked) input::placeholder,
@@ -355,25 +355,25 @@ fieldset + fieldset {
 }
 
 .docfile {
-  margin-top: 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
   position: relative;
+  align-items: center;
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
 }
 
 .docfile .docinpt {
-  cursor: pointer;
   z-index: 1;
-  background-color: var(--shape-button);
-  height: 2.5rem;
-  display: flex;
   align-items: center;
-  padding: 0.75rem;
+  display: flex;
   gap: 0.5rem;
-  border-radius: 0.5rem;
-  font: 400 var(--body-sm);
+  height: 2.5rem;
+  padding: 0.75rem;
   color: var(--text-head);
+  font: 400 var(--body-sm);
+  background-color: var(--shape-button);
+  border-radius: 0.5rem;
+  cursor: pointer;
 }
 
 .docfile .docinpt:hover {
@@ -386,8 +386,8 @@ fieldset + fieldset {
 
 .docfile input {
   all: unset;
-  font: 400 var(--body-md);
   color: var(--input-placeholder);
+  font: 400 var(--body-md);
 }
 
 .docfile input::file-selector-button {
@@ -404,13 +404,13 @@ fieldset + fieldset {
 }
 
 #data label {
-  font: 400 var(--body-sm);
   color: var(--text-body);
+  font: 400 var(--body-sm);
 }
 
 #data .requid .danger {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 0.5rem;
   margin-top: 0.5rem;
 }
@@ -440,19 +440,19 @@ fieldset + fieldset {
 
 #data .colum {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 1rem;
 }
 #checks {
-  padding-top: 2.5rem;
   display: grid;
   gap: 0.5rem;
+  padding-top: 2.5rem;
 }
 
 #checks label {
-  font: 400 var(--body-sm);
   color: var(--text-body);
+  font: 400 var(--body-sm);
 }
 
 #checks a {
@@ -464,8 +464,8 @@ fieldset + fieldset {
 }
 
 #checks .align {
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 0.75rem;
 }
 
@@ -480,11 +480,11 @@ fieldset + fieldset {
 
 #checks .box input {
   all: unset;
-  appearance: none;
   position: absolute;
-  width: 100%;
   height: 100%;
+  width: 100%;
   cursor: pointer;
+  appearance: none;
 }
 
 #checks .box:has(:checked) {
@@ -494,15 +494,15 @@ fieldset + fieldset {
   border-radius: 0.25rem;
 }
 #upload {
-  margin-inline: auto 0;
-  margin-block: 3rem 5rem;
-  background-color: var(--brand-dark);
-  display: flex;
   align-items: center;
+  display: flex;
   gap: 0.75rem;
-  padding: 0.75rem 1.25rem;
   height: 3rem;
+  margin-block: 3rem 5rem;
+  margin-inline: auto 0;
+  padding: 0.75rem 1.25rem;
   width: 11rem;
+  background-color: var(--brand-dark);
   border-radius: 0.5rem;
   cursor: pointer;
 }
@@ -514,8 +514,8 @@ fieldset + fieldset {
 
 #upload button {
   all: unset;
-  font: 500 var(--body-md);
   color: var(--text-head);
+  font: 500 var(--body-md);
 }
 
 #upload:hover {

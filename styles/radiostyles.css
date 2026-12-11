@@ -52,27 +52,27 @@
 }
 
 .card img {
-  border-radius: 0.25rem;
   margin: 0.25rem;
   width: 95%;
   object-fit: cover;
+  border-radius: 0.25rem;
 }
 
 .card label {
-  font: 400 var(--body-sm);
-  color: var(--text-head);
   display: block;
-  margin-inline: auto;
   margin-block: 0.25rem 0.5rem;
+  margin-inline: auto;
+  color: var(--text-head);
+  font: 400 var(--body-sm);
 }
 
 .card input {
   all: unset;
-  appearance: none;
   position: absolute;
-  cursor: pointer;
-  width: 100%;
   height: 100%;
+  width: 100%;
+  cursor: pointer;
+  appearance: none;
 }
 
 .card:hover,
