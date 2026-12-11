@@ -1,15 +1,30 @@
-# Formulário de convites
+# Festivite
 
-![Foto 1](https://github.com/user-attachments/assets/12c85253-6bcd-4d05-9450-b4168f79345c)
+Formulário web para personalizar convites digitais de eventos. O projeto foi desenvolvido como desafio prático da trilha Fullstack da Rocketseat.
 
-Feito como um desafio prático da trilha Fullstack, da Rocketseat, possibilitaria a geração de um convite para determinado evento.
-## Elaborado somente com:
+## Acessos
+
+- **Site publicado:** [ademirsandrini.github.io/Festivite](https://ademirsandrini.github.io/Festivite/)
+- **Repositório:** [github.com/ademirsandrini/Festivite](https://github.com/ademirsandrini/Festivite)
+
+![Prévia do Festivite](https://github.com/user-attachments/assets/12c85253-6bcd-4d05-9450-b4168f79345c)
+
+## Tecnologias
+
 - HTML
 - CSS
 
- ## Sobre o desenvolvimento do projeto
-  Elaboração de um formulário com inputs do tipo text, radio, checkbox, datetime-local, file, e-mail e tel e sua estilização por meio do CSS, aplicando propriedades estudadas até então para definir as posições, tamanho e temática dos elementos. Além disso, foi colocado em prática a elaboração de um layout para delimitar os espaços do forms e da imagem de capa.
-  O projeto ainda não apresenta responsividade para telas mobile, adaptado, somente, para desktop.
-  ### Planejamento futuro:
-  Aplicação da responsividade e captura de dados para que o convite seja, de fato, gerado.
-  
+## Recursos da interface
+
+- Formulário com campos para título, datas, tipo e local do evento, descrição e contato.
+- Opções de cores e temas para personalizar o convite.
+- Alternância entre os temas claro e escuro.
+- Campo para selecionar uma imagem de capa.
+
+## Estado do projeto
+
+A interface está publicada e disponível para desktop. A geração efetiva do convite e a adaptação para telas mobile ainda não foram implementadas.
+
+## Como visualizar localmente
+
+Abra o arquivo `index.html` em um navegador.
