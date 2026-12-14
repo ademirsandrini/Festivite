@@ -83,3 +83,21 @@
 .card:has(:checked) {
   border: 2px solid var(--brand-light);
 }
+
+@media (max-width: 600px) {
+  .card img {
+    aspect-ratio: 16 / 10;
+    height: auto;
+  }
+
+  .card label {
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .card label {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}

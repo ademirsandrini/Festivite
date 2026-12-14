@@ -20,10 +20,11 @@ Formulário web para personalizar convites digitais de eventos. O projeto foi de
 - Opções de cores e temas para personalizar o convite.
 - Alternância entre os temas claro e escuro.
 - Campo para selecionar uma imagem de capa.
+- Layout responsivo para desktop, tablet e celular.
 
 ## Estado do projeto
 
-A interface está publicada e disponível para desktop. A geração efetiva do convite e a adaptação para telas mobile ainda não foram implementadas.
+A interface está publicada e adaptada para diferentes tamanhos de tela. A geração efetiva do convite ainda não foi implementada.
 
 ## Como visualizar localmente
 
